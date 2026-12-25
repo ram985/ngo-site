@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>न्यू अवध फाउंडेशन | New Awadh Foundation</title>
+<meta name="description" content="न्यू अवध रूरल एंड डेवलपमेंट फाउंडेशन: शिक्षा, वृक्षारोपण, पुस्तकालय और महिला सशक्तिकरण।">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --r:#9e1911;
+  --r-dark:#73100a;
+  --o:#e86a17;
+  --y:#ffd426;
+  --g:#145332;
+  --g-dark:#0d3b23;
+  --ink:#261710;
+  --muted:#5f4c42;
+  --bg:#fffdf9;
+  --alt:#fdf3e3;
+  --card:#ffffff;
+  --border:#efe2ce;
+  --shadow:0 10px 30px rgba(42,24,16,.08);
+  --shadow-lg:0 18px 45px rgba(42,24,16,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  font:400 1.06rem/1.75 'Mukta',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.25}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.w{max-width:1140px;margin:auto;padding:0 20px}
+
+/* Top Utility Bar */
+.topbar{
+  background:var(--g-dark);
+  color:#e8f3ec;
+  font-size:.9rem;
+  padding:7px 0;
+}
+.topbar .w{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px 20px;
+}
+.topbar-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.topbar a:hover{color:var(--y)}
+
+/* Header & Navigation */
+header{
+  position:sticky;
+  top:0;
+  background:rgba(255,253,249,.95);
+  backdrop-filter:blur(10px);
+  border-bottom:3px solid var(--o);
+  box-shadow:0 4px 20px rgba(0,0,0,.05);
+  z-index:50;
+}
+header .w{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding-block:10px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.brand img{
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid var(--o);
+}
+.brand-text strong{
+  display:block;
+  font-family:'Rozha One',serif;
+  font-size:1.35rem;
+  color:var(--r);
+  line-height:1.1;
+}
+.brand-text span{
+  display:block;
+  font-size:.82rem;
+  color:var(--muted);
+  font-weight:600;
+}
+.nav-wrap{display:flex;align-items:center;gap:20px}
+nav{display:flex;align-items:center;gap:16px}
+nav a{
+  font-weight:600;
+  font-size:.98rem;
+  color:var(--ink);
+  position:relative;
+  padding:4px 0;
+}
+nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:0;
+  height:2.5px;
+  background:var(--o);
+  transition:width .2s;
+}
+nav a:hover{color:var(--r)}
+nav a:hover::after{width:100%}
+.nav-cta{
+  background:var(--r);
+  color:#fff !important;
+  padding:8px 18px;
+  border-radius:50px;
+  font-weight:600;
+  font-size:.95rem;
+  transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--r-dark);transform:translateY(-1px)}
+.nav-cta::after{display:none}
+.menu-btn{
+  display:none;
+  background:none;
+  border:2px solid var(--border);
+  border-radius:8px;
+  padding:6px 10px;
+  font-size:1.3rem;
+  color:var(--r);
+  cursor:pointer;
+}
+
+/* Hero Section */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(circle at 80% 20%,rgba(255,212,38,.28),transparent 40%),
+    radial-gradient(circle at 20% 80%,rgba(20,83,50,.35),transparent 45%),
+    linear-gradient(135deg,#c93b14 0%,var(--r) 52%,var(--r-dark) 100%);
+  color:#fff;
+  text-align:center;
+  padding:56px 0 118px;
+  overflow:hidden;
+}
+.hero-badge{
+  display:inline-block;
+  background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.3);
+  padding:5px 16px;
+  border-radius:50px;
+  font-size:.9rem;
+  font-weight:600;
+  letter-spacing:.3px;
+  margin-bottom:20px;
+}
+.hero img.l{
+  margin:0 auto 18px;
+  width:clamp(135px,22vw,185px);
+  height:clamp(135px,22vw,185px);
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid var(--y);
+  box-shadow:0 0 0 10px rgba(255,255,255,.15),0 18px 40px rgba(0,0,0,.35);
+}
+.hero h1{
+  font-size:clamp(2.4rem,6.5vw,4.3rem);
+  text-shadow:0 4px 16px rgba(0,0,0,.3);
+  margin-bottom:8px;
+}
+.hero p{
+  font-size:clamp(1.08rem,2.3vw,1.35rem);
+  max-width:600px;
+  margin:0 auto 28px;
+  color:#fff6ea;
+}
+.hero-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-weight:700;
+  padding:12px 26px;
+  border-radius:50px;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{
+  background:var(--y);
+  color:var(--ink);
+  box-shadow:0 8px 22px rgba(0,0,0,.22);
+}
+.btn-primary:hover{background:#ffe052;transform:translateY(-2px)}
+.btn-wa{
+  background:#1f9d55;
+  color:#fff;
+  box-shadow:0 8px 22px rgba(0,0,0,.22);
+}
+.btn-wa:hover{background:#188246;transform:translateY(-2px)}
+.btn-outline{
+  background:rgba(255,255,255,.14);
+  color:#fff;
+  border:2px solid rgba(255,255,255,.65);
+}
+.btn-outline:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+
+/* Overlapping Pillars Strip */
+.work{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+  margin-top:-64px;
+  position:relative;
+  z-index:10;
+}
+.work a{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-top:5px solid var(--o);
+  border-radius:16px;
+  padding:22px 16px;
+  text-align:center;
+  box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.work a:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.work .ico{
+  display:inline-grid;
+  place-items:center;
+  width:54px;
+  height:54px;
+  border-radius:50%;
+  background:var(--alt);
+  font-size:1.7rem;
+  margin-bottom:10px;
+}
+.work b{display:block;font-size:1.2rem;color:var(--r);margin-bottom:2px}
+.work span{font-size:.94rem;color:var(--muted)}
+
+/* Sections */
+section{padding:72px 0}
+.alt{background:var(--alt)}
+.sec-head{margin-bottom:32px}
+.sec-tag{
+  display:inline-block;
+  color:var(--g);
+  background:#e6f4ec;
+  font-weight:700;
+  font-size:.86rem;
+  padding:3px 12px;
+  border-radius:50px;
+  margin-bottom:8px;
+}
+h2{font-size:clamp(1.85rem,4vw,2.7rem);color:var(--r)}
+h2::after{
+  content:"";
+  display:block;
+  width:68px;
+  height:4px;
+  background:var(--o);
+  border-radius:4px;
+  margin-top:8px;
+}
+.lead{max-width:66ch;color:var(--muted);font-size:1.1rem;margin-top:12px}
+
+/* About & Director 2-Column */
+.about-grid{
+  display:grid;
+  grid-template-columns:1.25fr .95fr;
+  gap:36px;
+  align-items:center;
+}
+.highlights{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+  margin-top:24px;
+}
+.hl-box{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-left:4px solid var(--g);
+  padding:14px 16px;
+  border-radius:10px;
+}
+.hl-box strong{display:block;color:var(--ink);font-size:1.02rem}
+.hl-box span{font-size:.9rem;color:var(--muted)}
+.director{
+  background:linear-gradient(145deg,#fff9e6,#ffefba);
+  border:2px solid var(--o);
+  border-radius:20px;
+  padding:30px 26px;
+  box-shadow:var(--shadow);
+  position:relative;
+}
+.director-role{
+  display:inline-block;
+  background:var(--r);
+  color:#fff;
+  font-size:.82rem;
+  font-weight:700;
+  padding:3px 12px;
+  border-radius:50px;
+  margin-bottom:10px;
+}
+.director h3{font-size:2rem;color:var(--r);margin-bottom:4px}
+.director p{color:var(--ink);margin-bottom:18px}
+.dir-actions{display:flex;flex-wrap:wrap;gap:10px}
+.dir-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:var(--r);
+  color:#fff;
+  padding:9px 18px;
+  border-radius:50px;
+  font-weight:600;
+  font-size:.95rem;
+}
+.dir-btn.wa{background:var(--g)}
+.dir-btn:hover{opacity:.92}
+
+/* Gallery Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+  gap:22px;
+}
+figure{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+  cursor:pointer;
+}
+figure:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.img-box{overflow:hidden;position:relative}
+figure img{
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  transition:transform .4s ease;
+}
+figure:hover img{transform:scale(1.06)}
+figcaption{
+  padding:14px 18px;
+  font-weight:600;
+  color:var(--ink);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+figcaption::after{
+  content:"↗";
+  color:var(--o);
+  font-size:1rem;
+  font-weight:700;
+}
+
+/* Split Feature Layout */
+.feature-split{
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  gap:36px;
+  align-items:center;
+}
+.feature-split.reverse .feature-media{order:2}
+.feature-quote{
+  background:var(--card);
+  border-left:4px solid var(--o);
+  padding:16px 20px;
+  border-radius:0 12px 12px 0;
+  margin-top:18px;
+  font-weight:600;
+  color:var(--r);
+  box-shadow:0 4px 14px rgba(0,0,0,.04);
+}
+
+/* Donation / UPI Section */
+.donate-grid{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:36px;
+  align-items:center;
+}
+.upi-box{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  background:var(--card);
+  border:2px dashed var(--o);
+  border-radius:14px;
+  padding:14px 18px;
+  margin:22px 0 18px;
+}
+.upi-box small{display:block;font-size:.82rem;color:var(--muted);font-weight:600}
+.upi-id{
+  font-family:monospace;
+  font-size:1.18rem;
+  font-weight:700;
+  color:var(--ink);
+  letter-spacing:.3px;
+}
+.copy-btn{
+  background:var(--g);
+  color:#fff;
+  border:0;
+  padding:9px 16px;
+  border-radius:50px;
+  font:600 .92rem 'Mukta',sans-serif;
+  cursor:pointer;
+  transition:background .2s,transform .15s;
+}
+.copy-btn:hover{background:var(--g-dark);transform:translateY(-1px)}
+.donate-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pay-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:var(--r);
+  color:#fff;
+  padding:11px 22px;
+  border-radius:50px;
+  font-weight:700;
+  box-shadow:0 8px 20px rgba(158,25,17,.22);
+  transition:background .2s,transform .2s;
+}
+.pay-btn:hover{background:var(--r-dark);transform:translateY(-2px)}
+.donate-note{
+  margin-top:14px;
+  font-size:.92rem;
+  color:var(--muted);
+}
+.qr-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:22px;
+  text-align:center;
+  box-shadow:var(--shadow-lg);
+  max-width:340px;
+  margin:auto;
+}
+.qr-card img{
+  width:100%;
+  max-width:270px;
+  margin:0 auto 12px;
+  border-radius:14px;
+}
+.qr-card p{
+  font-weight:700;
+  color:var(--r);
+  font-size:1rem;
+}
+.qr-card span{
+  display:block;
+  font-size:.86rem;
+  color:var(--muted);
+}
+
+/* Join Us Banner */
+.cta-band{
+  background:linear-gradient(135deg,var(--g) 0%,var(--g-dark) 100%);
+  color:#fff;
+  padding:56px 0;
+  text-align:center;
+}
+.cta-band h2{color:var(--y)}
+.cta-band h2::after{margin:10px auto 0;background:var(--y)}
+.cta-band p{max-width:600px;margin:14px auto 26px;color:#e4f2ea;font-size:1.1rem}
+
+/* Footer */
+footer{
+  background:#1c120d;
+  color:#e8ddd6;
+  padding:60px 0 0;
+}
+.foot-grid{
+  display:grid;
+  grid-template-columns:1.3fr .8fr 1.2fr;
+  gap:36px;
+  padding-bottom:44px;
+}
+footer h3{color:var(--y);font-size:1.5rem;margin-bottom:14px}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.foot-brand img{width:54px;height:54px;border-radius:50%;border:2px solid var(--y)}
+.foot-cin{
+  display:inline-block;
+  margin-top:10px;
+  background:rgba(255,255,255,.08);
+  padding:4px 10px;
+  border-radius:6px;
+  font-size:.86rem;
+  color:#ffd426;
+}
+.foot-links{list-style:none;display:grid;gap:8px}
+.foot-links a:hover{color:var(--y);padding-left:4px;transition:.2s}
+.foot-contact p{margin-bottom:10px;display:flex;gap:10px;align-items:flex-start}
+.foot-contact a:hover{color:var(--y);text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);
+  padding:18px 0;
+  text-align:center;
+  font-size:.9rem;
+  color:#bcaaa0;
+}
+
+/* Floating WhatsApp Button */
+.float-wa{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25d366;
+  color:#fff;
+  width:56px;
+  height:56px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  box-shadow:0 8px 24px rgba(37,211,102,.45);
+  z-index:40;
+  transition:transform .2s;
+}
+.float-wa:hover{transform:scale(1.08)}
+
+/* Lightbox Modal */
+.lightbox{
+  position:fixed;
+  inset:0;
+  background:rgba(15,10,8,.9);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  z-index:100;
+}
+.lightbox.open{display:flex}
+.lb-inner{max-width:900px;width:100%;text-align:center;position:relative}
+.lb-inner img{
+  max-height:80vh;
+  margin:auto;
+  border-radius:12px;
+  box-shadow:0 20px 60px rgba(0,0,0,.6);
+}
+.lb-cap{color:#fff;margin-top:14px;font-size:1.15rem;font-weight:600}
+.lb-close{
+  position:fixed;
+  top:18px;
+  right:22px;
+  background:rgba(255,255,255,.15);
+  color:#fff;
+  border:0;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  font-size:1.6rem;
+  cursor:pointer;
+}
+.lb-close:hover{background:var(--r)}
+
+/* Responsive */
+@media(max-width:960px){
+  .work{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.feature-split,.donate-grid,.foot-grid{grid-template-columns:1fr}
+  .feature-split.reverse .feature-media{order:0}
+  .menu-btn{display:block}
+  .nav-wrap{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:var(--bg);
+    border-bottom:3px solid var(--o);
+    padding:16px 20px 22px;
+    box-shadow:0 14px 30px rgba(0,0,0,.12);
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .nav-wrap.open{display:flex}
+  nav{flex-direction:column;align-items:flex-start;width:100%;gap:10px}
+  nav a{width:100%;padding:6px 0;border-bottom:1px solid var(--border)}
+  .nav-cta{width:100%;text-align:center;margin-top:6px}
+}
+@media(max-width:540px){
+  .topbar{font-size:.82rem}
+  .highlights{grid-template-columns:1fr}
+  .work{gap:12px}
+  .work a{padding:16px 10px}
+  section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<!-- Top Info Strip -->
+<div class="topbar">
+  <div class="w">
+    <span>📍 मिल्कीपुर, फैज़ाबाद (अयोध्या), उ.प्र.</span>
+    <div class="topbar-links">
+      <a href="tel:+918009076666">📞 8009076666</a>
+      <a href="mailto:naradf98428@gmail.com">✉️ naradf98428@gmail.com</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="w">
+    <a class="brand" href="#top">
+      <img src="images/logo.png" alt="न्यू अवध फाउंडेशन लोगो">
+      <div class="brand-text">
+        <strong>न्यू अवध फाउंडेशन</strong>
+        <span>रजिस्टर्ड NGO • मिल्कीपुर, अयोध्या</span>
+      </div>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="मेनू खोलें">☰</button>
+    <div class="nav-wrap" id="navWrap">
+      <nav>
+        <a href="#about">परिचय</a>
+        <a href="#school">विद्यालय</a>
+        <a href="#ped">वृक्षारोपण</a>
+        <a href="#library">पुस्तकालय</a>
+        <a href="#mahila">महिला समूह</a>
+        <a href="#deewar">दीवार</a>
+        <a href="#contact">संपर्क</a>
+      </nav>
+      <a class="nav-cta" href="#donate">❤️ सहयोग करें</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero" id="top">
+  <div class="w">
+    <span class="hero-badge">New Awadh Rural &amp; Development Foundation</span>
+    <img class="l" src="images/logo.png" alt="न्यू अवध फाउंडेशन लोगो">
+    <h1>न्यू अवध फाउंडेशन</h1>
+    <p>शिक्षा, हरियाली और महिला स्वावलंबन के लिए गाँव के साथ</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#donate">❤️ सहयोग / दान करें</a>
+      <a class="btn btn-wa" href="https://wa.me/918009076666" target="_blank" rel="noopener">💬 WhatsApp पर जुड़ें</a>
+      <a class="btn btn-outline" href="tel:+918009076666">📞 कॉल करें</a>
+    </div>
+  </div>
+</div>
+
+<!-- Four Pillars -->
+<div class="w work">
+  <a href="#school">
+    <span class="ico">📚</span>
+    <b>शिक्षा</b>
+    <span>गोद लिया विद्यालय</span>
+  </a>
+  <a href="#ped">
+    <span class="ico">🌳</span>
+    <b>वृक्षारोपण</b>
+    <span>हरा-भरा गाँव</span>
+  </a>
+  <a href="#library">
+    <span class="ico">📖</span>
+    <b>पुस्तकालय</b>
+    <span>सबके लिए किताबें</span>
+  </a>
+  <a href="#mahila">
+    <span class="ico">🤝</span>
+    <b>महिला समूह</b>
+    <span>आत्मनिर्भर महिला</span>
+  </a>
+</div>
+
+<!-- About & Director -->
+<section id="about">
+  <div class="w about-grid">
+    <div>
+      <span class="sec-tag">संस्था का परिचय</span>
+      <h2>हमारे बारे में</h2>
+      <p class="lead">New Awadh Rural and Development Foundation एक ग़ैर-सरकारी संस्था (NGO) है, जो मिल्कीपुर क्षेत्र में ग्रामीण विकास, बच्चों की शिक्षा, पर्यावरण संरक्षण और महिलाओं के स्वावलंबन के लिए निरंतर काम करती है।</p>
+      <div class="highlights">
+        <div class="hl-box">
+          <strong>रजिस्टर्ड संस्था</strong>
+          <span>CIN: U85320UP2017NPL098428</span>
+        </div>
+        <div class="hl-box">
+          <strong>ज़मीनी स्तर पर कार्य</strong>
+          <span>अछोरा व मिल्कीपुर, अयोध्या क्षेत्र</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="director">
+      <span class="director-role">नेतृत्व</span>
+      <h3>कर्मवीर सिंह</h3>
+      <p>डायरेक्टर, न्यू अवध फाउंडेशन</p>
+      <div class="dir-actions">
+        <a class="dir-btn" href="tel:+918009076666">📞 8009076666</a>
+        <a class="dir-btn wa" href="https://wa.me/918009076666" target="_blank" rel="noopener">💬 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Adopted School -->
+<section id="school" class="alt">
+  <div class="w">
+    <div class="sec-head">
+      <span class="sec-tag">शिक्षा पहल</span>
+      <h2>हमारा गोद लिया प्राथमिक विद्यालय</h2>
+      <p class="lead">हमने एक प्राथमिक विद्यालय को गोद लिया है और वहाँ बच्चों की पढ़ाई और ज़रूरतों के लिए काम करते हैं।</p>
+    </div>
+    <div class="grid">
+      <figure data-img="images/bachche.jpg" data-cap="कक्षा में बच्चों के साथ">
+        <div class="img-box"><img src="images/bachche.jpg" alt="कक्षा में बच्चों के साथ" loading="lazy"></div>
+        <figcaption>कक्षा में बच्चों के साथ</figcaption>
+      </figure>
+      <figure data-img="images/school-saman.jpg" data-cap="बच्चों को पढ़ाई का सामान">
+        <div class="img-box"><img src="images/school-saman.jpg" alt="बच्चों को पढ़ाई का सामान" loading="lazy"></div>
+        <figcaption>बच्चों को पढ़ाई का सामान</figcaption>
+      </figure>
+      <figure data-img="images/tiranga.jpg" data-cap="बच्चों के साथ राष्ट्रीय पर्व">
+        <div class="img-box"><img src="images/tiranga.jpg" alt="बच्चों के साथ राष्ट्रीय पर्व" loading="lazy"></div>
+        <figcaption>बच्चों के साथ राष्ट्रीय पर्व</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Tree Plantation -->
+<section id="ped">
+  <div class="w">
+    <div class="sec-head">
+      <span class="sec-tag">पर्यावरण संरक्षण</span>
+      <h2>वृक्षारोपण</h2>
+      <p class="lead">“स्वच्छ पर्यावरण, सुरक्षित जीवन”। हम गाँव और स्कूलों में पेड़ लगाते हैं।</p>
+    </div>
+    <div class="grid">
+      <figure data-img="images/ped-school.jpg" data-cap="विद्यालय में बच्चों के साथ">
+        <div class="img-box"><img src="images/ped-school.jpg" alt="विद्यालय में बच्चों के साथ" loading="lazy"></div>
+        <figcaption>विद्यालय में बच्चों के साथ</figcaption>
+      </figure>
+      <figure data-img="images/ped2.jpg" data-cap="गाँव के युवाओं के साथ">
+        <div class="img-box"><img src="images/ped2.jpg" alt="गाँव के युवाओं के साथ" loading="lazy"></div>
+        <figcaption>गाँव के युवाओं के साथ</figcaption>
+      </figure>
+      <figure data-img="images/ped1.jpg" data-cap="पौधा रोपते हुए">
+        <div class="img-box"><img src="images/ped1.jpg" alt="पौधा रोपते हुए" loading="lazy"></div>
+        <figcaption>पौधा रोपते हुए</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Library (Split Feature) -->
+<section id="library" class="alt">
+  <div class="w feature-split">
+    <div>
+      <span class="sec-tag">ज्ञान का केंद्र</span>
+      <h2>पुस्तकालय</h2>
+      <p class="lead">हमने अछोरा में पुस्तकालय खोला है, ताकि गाँव के विद्यार्थियों को किताबें पास में मिलें।</p>
+      <div class="feature-quote">“हर विद्यार्थी तक अच्छी किताबें पहुँचाना ही सशक्त समाज की नींव है।”</div>
+    </div>
+    <div class="feature-media">
+      <figure data-img="images/pustakalaya.jpg" data-cap="पुस्तकालय का शुभारंभ">
+        <div class="img-box"><img src="images/pustakalaya.jpg" alt="पुस्तकालय का शुभारंभ" loading="lazy"></div>
+        <figcaption>पुस्तकालय का शुभारंभ</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Women SHG -->
+<section id="mahila">
+  <div class="w">
+    <div class="sec-head">
+      <span class="sec-tag">महिला सशक्तिकरण</span>
+      <h2>महिला स्वयं सहायता समूह</h2>
+      <p class="lead">स्वावलंबी महिला, आत्मनिर्भर महिला। महिलाओं को समूह से जोड़कर काम और जानकारी देते हैं।</p>
+    </div>
+    <div class="grid">
+      <figure data-img="images/shg1.jpg" data-cap="स्वयं सहायता समूह">
+        <div class="img-box"><img src="images/shg1.jpg" alt="स्वयं सहायता समूह" loading="lazy"></div>
+        <figcaption>स्वयं सहायता समूह</figcaption>
+      </figure>
+      <figure data-img="images/shg2.jpg" data-cap="समूह की बैठक">
+        <div class="img-box"><img src="images/shg2.jpg" alt="समूह की बैठक" loading="lazy"></div>
+        <figcaption>समूह की बैठक</figcaption>
+      </figure>
+      <figure data-img="images/shg-mahila.jpg" data-cap="आत्मनिर्भर महिला, आत्मनिर्भर समाज">
+        <div class="img-box"><img src="images/shg-mahila.jpg" alt="आत्मनिर्भर महिला, आत्मनिर्भर समाज" loading="lazy"></div>
+        <figcaption>आत्मनिर्भर महिला, आत्मनिर्भर समाज</figcaption>
+      </figure>
+      <figure data-img="images/baithak1.jpg" data-cap="गाँव में महिला बैठक">
+        <div class="img-box"><img src="images/baithak1.jpg" alt="गाँव में महिला बैठक" loading="lazy"></div>
+        <figcaption>गाँव में महिला बैठक</figcaption>
+      </figure>
+      <figure data-img="images/baithak2.jpg" data-cap="जानकारी साझा करते हुए">
+        <div class="img-box"><img src="images/baithak2.jpg" alt="जानकारी साझा करते हुए" loading="lazy"></div>
+        <figcaption>जानकारी साझा करते हुए</figcaption>
+      </figure>
+      <figure data-img="images/jan-yojana.jpg" data-cap="जन योजना अभियान">
+        <div class="img-box"><img src="images/jan-yojana.jpg" alt="जन योजना अभियान" loading="lazy"></div>
+        <figcaption>जन योजना अभियान</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Wall of Kindness (Split Feature Reverse) -->
+<section id="deewar" class="alt">
+  <div class="w feature-split reverse">
+    <div>
+      <span class="sec-tag">मानवीय पहल</span>
+      <h2>उम्मीद और मुस्कान की दीवार</h2>
+      <p class="lead">जो आपके पास अधिक है यहाँ छोड़ जाएँ, जो आपकी ज़रूरत का है यहाँ से ले जाएँ।</p>
+      <div class="feature-quote">“आपका छोटा सा सहयोग किसी के चेहरे पर बड़ी मुस्कान ला सकता है।”</div>
+    </div>
+    <div class="feature-media">
+      <figure data-img="images/deewar.jpg" data-cap="दीवार का उद्घाटन">
+        <div class="img-box"><img src="images/deewar.jpg" alt="दीवार का उद्घाटन" loading="lazy"></div>
+        <figcaption>दीवार का उद्घाटन</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Felicitation -->
+<section id="samman">
+  <div class="w">
+    <div class="sec-head">
+      <span class="sec-tag">प्रोत्साहन</span>
+      <h2>सम्मान समारोह</h2>
+      <p class="lead">अच्छा काम करने वालों का हम सम्मान करते हैं।</p>
+    </div>
+    <div class="grid">
+      <figure data-img="images/samman1.jpg" data-cap="प्रमाण पत्र वितरण">
+        <div class="img-box"><img src="images/samman1.jpg" alt="प्रमाण पत्र वितरण" loading="lazy"></div>
+        <figcaption>प्रमाण पत्र वितरण</figcaption>
+      </figure>
+      <figure data-img="images/samman2.jpg" data-cap="सम्मान पत्र">
+        <div class="img-box"><img src="images/samman2.jpg" alt="सम्मान पत्र" loading="lazy"></div>
+        <figcaption>सम्मान पत्र</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Donation / UPI QR Section -->
+<section id="donate" class="alt">
+  <div class="w donate-grid">
+    <div>
+      <span class="sec-tag">सहयोग / दान</span>
+      <h2>नेक कार्य में अपना सहयोग दें</h2>
+      <p class="lead">आपका छोटा सा आर्थिक सहयोग बच्चों की पढ़ाई, पुस्तकालय की किताबों, वृक्षारोपण और ग्रामीण विकास के कार्यों को आगे बढ़ाने में मदद करता है।</p>
+
+      <div class="upi-box">
+        <div>
+          <small>आधिकारिक UPI ID</small>
+          <span class="upi-id" id="upiText">8009076666@ptyes</span>
+        </div>
+        <button class="copy-btn" id="copyUpiBtn" type="button">📋 UPI ID कॉपी करें</button>
+      </div>
+
+      <div class="donate-actions">
+        <a class="pay-btn" href="upi://pay?pa=8009076666@ptyes&pn=New%20Awadh%20Foundation&cu=INR">📲 UPI ऐप से सहयोग करें</a>
+        <a class="dir-btn wa" href="https://wa.me/918009076666?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20%E0%A4%AE%E0%A5%88%E0%A4%82%20%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A5%82%20%E0%A4%85%E0%A4%B5%E0%A4%A7%20%E0%A4%AB%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%B6%E0%A4%A8%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B8%E0%A4%B9%E0%A4%AF%E0%A5%8B%E0%A4%97%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A4%BE/%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener">💬 रसीद / जानकारी के लिए WhatsApp</a>
+      </div>
+      <p class="donate-note">किसी भी UPI ऐप (Paytm, PhonePe, Google Pay, BHIM) से QR स्कैन करके सीधे सहयोग कर सकते हैं।</p>
+    </div>
+
+    <div class="qr-card">
+      <img src="images/qr.png" alt="न्यू अवध फाउंडेशन UPI QR कोड - 8009076666@ptyes" loading="lazy">
+      <p>स्कैन करें और सहयोग करें</p>
+      <span>Paytm • PhonePe • Google Pay • BHIM</span>
+    </div>
+  </div>
+</section>
+
+<!-- Join CTA Band -->
+<div class="cta-band">
+  <div class="w">
+    <h2>इस नेक मुहिम का हिस्सा बनें</h2>
+    <p>यदि आप शिक्षा, वृक्षारोपण या ग्रामीण विकास के कार्यों में स्वयंसेवक के रूप में जुड़ना चाहते हैं, तो हमसे सीधे संपर्क करें।</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="tel:+918009076666">📞 कॉल करें: 8009076666</a>
+      <a class="btn btn-wa" href="https://wa.me/918009076666" target="_blank" rel="noopener">💬 WhatsApp संदेश भेजें</a>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer id="contact">
+  <div class="w">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="images/logo.png" alt="न्यू अवध फाउंडेशन लोगो">
+          <h3>न्यू अवध फाउंडेशन</h3>
+        </div>
+        <p>New Awadh Rural and Development Foundation — शिक्षा, हरियाली और महिला स्वावलंबन के लिए समर्पित।</p>
+        <span class="foot-cin">CIN: U85320UP2017NPL098428</span>
+      </div>
+
+      <div>
+        <h3>मुख्य लिंक</h3>
+        <ul class="foot-links">
+          <li><a href="#about">हमारे बारे में</a></li>
+          <li><a href="#school">गोद लिया विद्यालय</a></li>
+          <li><a href="#ped">वृक्षारोपण</a></li>
+          <li><a href="#library">पुस्तकालय</a></li>
+          <li><a href="#mahila">महिला स्वयं सहायता समूह</a></li>
+          <li><a href="#donate">सहयोग / दान करें</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-contact">
+        <h3>संपर्क करें</h3>
+        <p><span>📍</span><span>H. No. 120G, रायबरेली रोड, अछोरा, दुर्गा जी मंदिर के पास, मिल्कीपुर, फैज़ाबाद (अयोध्या), उ.प्र. 224225</span></p>
+        <p><span>📞</span><span>डायरेक्टर: <a href="tel:+918009076666">8009076666</a></span></p>
+        <p><span>✉️</span><span>ईमेल: <a href="mailto:naradf98428@gmail.com">naradf98428@gmail.com</a></span></p>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div class="w">© New Awadh Rural and Development Foundation • सर्वाधिकार सुरक्षित</div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a class="float-wa" href="https://wa.me/918009076666" target="_blank" rel="noopener" aria-label="WhatsApp पर संपर्क करें" title="WhatsApp पर जुड़ें">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.72 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.43-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.87 9.87 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.88 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+</a>
+
+<!-- Photo Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <button class="lb-close" id="lbClose" aria-label="बंद करें">&times;</button>
+  <div class="lb-inner">
+    <img id="lbImg" src="" alt="">
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+</div>
+
+<script>
+// Mobile Menu Toggle
+const menuBtn = document.getElementById('menuBtn');
+const navWrap = document.getElementById('navWrap');
+menuBtn.addEventListener('click', () => {
+  navWrap.classList.toggle('open');
+  menuBtn.textContent = navWrap.classList.contains('open') ? '✕' : '☰';
+});
+navWrap.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navWrap.classList.remove('open');
+  menuBtn.textContent = '☰';
+}));
+
+// Copy UPI ID
+const copyUpiBtn = document.getElementById('copyUpiBtn');
+const upiText = document.getElementById('upiText').textContent.trim();
+copyUpiBtn.addEventListener('click', () => {
+  navigator.clipboard.writeText(upiText).then(() => {
+    copyUpiBtn.textContent = '✓ कॉपी हो गया';
+    setTimeout(() => { copyUpiBtn.textContent = '📋 UPI ID कॉपी करें'; }, 2200);
+  });
+});
+
+// Lightbox for Gallery Photos
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+document.querySelectorAll('figure[data-img]').forEach(fig => {
+  fig.addEventListener('click', () => {
+    lbImg.src = fig.dataset.img;
+    lbImg.alt = fig.dataset.cap;
+    lbCap.textContent = fig.dataset.cap;
+    lb.classList.add('open');
+  });
+});
+function closeLb(){ lb.classList.remove('open'); }
+document.getElementById('lbClose').addEventListener('click', closeLb);
+lb.addEventListener('click', e => { if(e.target === lb) closeLb(); });
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeLb(); });
+</script>
+</body>
+</html>
